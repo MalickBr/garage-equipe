@@ -7,6 +7,7 @@ vehicules.forEach((v) => console.log(`${utils.decrire(v)} · ${utils.formaterPri
 
 // === Statistiques (personne A) ===
 
+console.log("Statistiques :", utils.statistiques(vehicules));
 
 // === Prix moyen ===
 console.log("Prix moyen :", utils.formaterPrix(utils.prixMoyen(vehicules)));
